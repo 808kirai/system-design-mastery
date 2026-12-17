@@ -12,6 +12,8 @@
 - **Sourced.** Every claim about Redis, Stripe, Cassandra, AWS, Raft and the rest links to a primary source: official docs, the original paper, or the engineering blog.
 - **Tested.** 440 unit tests, including property tests ("a hash ring only moves keys to the new node") and chaos tests ("no two Raft nodes ever apply different commands").
 
+> Preparing for an interview, now or one day? Star the repo so it's one click away the week before yours. It also helps the next person preparing find it.
+
 ## Start in 30 seconds
 
 ```bash
