@@ -179,7 +179,6 @@ Questions, ideas or something you built on a chapter? Start a thread in [Discuss
   <a href="https://github.com/haseemajaz"><img src="assets/contributors/haseemajaz.svg" width="136" alt="Haseem Ajaz"></a>
   <a href="https://github.com/8Ashwinee"><img src="assets/contributors/8Ashwinee.svg" width="136" alt="Ashwinee Siyane"></a>
   <a href="https://github.com/bluzername"><img src="assets/contributors/bluzername.svg" width="136" alt="Evyatar Bluzer"></a>
-  <a href="https://github.com/5UM-4N"><img src="assets/contributors/5UM-4N.svg" width="136" alt="Suman Luitel"></a>
 </p>
 
 If this repo helped a concept click, a star helps the next learner find it.
